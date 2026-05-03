@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "332374461256",
+    "project_id": "mychat-da9ac",
+    "storage_bucket": "mychat-da9ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332374461256:android:2772c26ab5fbe2a1c9c17d",
+        "android_client_info": {
+          "package_name": "com.mychat.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "332374461256-pb0o7dn9v7g1lr7eba63vskrrerfpdjk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLg0nEGHyVb3TJ9rSwNk0TpQhWU_s_RLU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "332374461256-pb0o7dn9v7g1lr7eba63vskrrerfpdjk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
